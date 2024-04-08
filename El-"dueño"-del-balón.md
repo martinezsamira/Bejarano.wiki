@@ -1,0 +1,1 @@
+"Esta Ciudad tiene un particular olor a fritanga".Con este grafiti de fondo, escrito en la pared en la que bugio ya había contado los cuatro pasos para armar  la portería con dos piedras, pálida se sacaba a uno, a otro y como no  le gustaba hacer gol, se devolvía, se gafiaba a otro y se la entregaba a Málafacha, a quien si le gustaba mandar el  balón "al fondo de las piola".
